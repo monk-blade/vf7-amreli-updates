@@ -1,11 +1,12 @@
 {
-  "generation": 2026122912,
+  "generation": 2026122922,
   "base_generation": 2026100200,
   "package_type": "delta",
+  "apply_mode": "replace",
   "schema": 5,
-  "built_at": "2026-12-29T12:52:49Z",
-  "size": 349863936,
-  "sha256": "5da1fd09c2addea45b0796f4c7a3d4e28ab7e3616b3fa742cbb1f5f1a28439f3",
+  "built_at": "2026-12-29T16:36:10Z",
+  "size": 533311488,
+  "sha256": "7cc96aabe7799713bc78afb6f558833905f5d2c7903996b9561e46be25b4dd47",
   "villages": [
     "01-001",
     "01-003",
@@ -541,8 +542,8 @@
     "12-001"
   ],
   "village_count": 532,
-  "download_url": "https://github.com/monk-blade/vf7-amreli-updates/releases/download/db-2026122912/delta-2026122912.db",
-  "min_app_version": "0.11-delta3",
-  "github_tag": "db-2026122912",
-  "object_key": "delta-2026122912.db"
+  "download_url": "https://github.com/monk-blade/vf7-amreli-updates/releases/download/db-2026122922/delta-2026122922.db",
+  "min_app_version": "0.11-delta4",
+  "github_tag": "db-2026122922",
+  "object_key": "delta-2026122922.db"
 }
