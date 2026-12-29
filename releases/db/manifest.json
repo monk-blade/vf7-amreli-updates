@@ -3,9 +3,9 @@
   "base_generation": 2026100200,
   "package_type": "delta",
   "schema": 5,
-  "built_at": "2026-12-29T12:18:04Z",
-  "size": 309891072,
-  "sha256": "cd82f1f082ac49e1dbcf4a2a1e9f5a1c5d65e7c9fddc2661e90244a81adb643e",
+  "built_at": "2026-12-29T12:46:33Z",
+  "size": 349863936,
+  "sha256": "47361297fb69b93b9c64750a98a75d703d48a4e6033fdee0cd5e79aeb6b9d679",
   "villages": [
     "01-001",
     "01-003",
